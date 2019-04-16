@@ -1,3 +1,10 @@
 Brain is a small computing cluster running [Rocks 7](http://www.rocksclusters.org/). The cluster currently consists of 8 compute nodes, and 1 head node with a total capacity of 208 cores, and approximately 3TB of RAM. Cluster nodes are interconnected via 2x 10Gb Ethernet.
 
 This Wiki will serve as the primary source for cluster documentation. It will be divided into two major topic groups, cluster administration, and end-user tasks. In cases where a topic must reference potentially sensitive information, that information should be stored on the [DEOHS Portal](https://portal.deohs.washington.edu/), and a reference link provided.
+
+## Additional Documentation
+
+### Rocks
+
+* [Base Users Guide](http://central-7-0-x86-64.rocksclusters.org/roll-documentation/base/7.0/)
+* [Grid Engine Users Guide](http://central-7-0-x86-64.rocksclusters.org/roll-documentation/sge/7.0/)

@@ -41,6 +41,10 @@ For the private interface, bonding must be configured after installation.
 
 Before deploying the first compute nodes, it's important to build all update rolls, and apply them to the head node. This will avoid the need to redeploy any compute nodes, after the rolls are built. The update process is covered in detail on the [Updating](https://github.com/deohs/ehbrain/wiki/Updating) page.
 
+## X2Go
+
+Brain is meant to accommodate a wide assortment of use cases, and user requirements. Among those requirements is the ability to use graphical applications, such as RStudio. To meet hose graphical needs, X2Go is installed on the head node. The install process is covered in a detail on the [X2Go Install](https://github.com/deohs/ehbrain/wiki/X2Go-Install) page.
+
 ## Computing nodes
 
 ### UEFI Boot

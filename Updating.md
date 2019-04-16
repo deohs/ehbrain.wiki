@@ -1,0 +1,34 @@
+Rocks updates should be built into "rolls", simplifying rollbacks, and ensuring cluster nodes are configured consistently. For updates, there are two main groups, point release upgrades, and their associated updates.
+
+## Building Update Roll
+
+### Point Release Upgrade
+
+A point release upgrade, will upgrade the CentOS distribution from 7.4 to 7.6. In the case of this example, it upgrades to 7.6.1810.
+
+    rocks create mirror http://centos.s.uw.edu/centos/7.6.1810/os/x86_64/Packages/ rollname=CentOS_7_6_1810
+    rocks add roll CentOS_7_6_1810-7.0-0.x86_64.disk1.iso
+    rocks enable roll CentOS_7_6_1810
+    cd /export/rocks/install
+    rocks create distro 
+
+### Point Release Update
+
+A point release update, includes all relevant updates for a specific point release, such as 7.6.1810.
+
+    rocks create mirror http://centos.s.uw.edu/centos/7.6.1810/updates/x86_64/Packages/ rollname=CentOS_7_6_1810_Update_2019_04_03
+    rocks add roll CentOS_7_6_1810_Update_2019_04_03-7.0-0.x86_64.disk1.iso
+    rocks enable roll CentOS_7_6_1810_Update_2019_04_03
+    cd /export/rocks/install
+    rocks create distro
+
+## Updating Nodes
+
+### Head node
+
+Updating the head node is simply a matter of running yum, and rebooting.
+
+    yum clean all
+    yum check-update
+    yum update
+    reboot

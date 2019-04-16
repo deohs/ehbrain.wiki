@@ -1,4 +1,7 @@
-## BIOS Configuration
+## Head node
+
+
+## Computing nodes
 
 ### UEFI Boot
 

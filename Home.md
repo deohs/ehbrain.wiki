@@ -2,7 +2,7 @@ Brain is a small computing cluster running [Rocks 7](http://www.rocksclusters.or
 
 This Wiki will serve as the primary source for cluster documentation. It will be divided into two major topic groups, cluster administration, and end-user tasks. In cases where a topic must reference potentially sensitive information, that information should be stored on the [DEOHS Portal](https://portal.deohs.washington.edu/), and a reference link provided.
 
-## Additional Documentation
+## Additional Resources
 
 ### Rocks
 

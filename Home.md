@@ -1,1 +1,1 @@
-Welcome to the ehbrain wiki!
+Brain is a small computing cluster running [Rocks 7](http://www.rocksclusters.org/). The cluster currently consists of 8 compute nodes, and 1 head node with a total capacity of 208 cores, and approximately 3TB of RAM. Cluster nodes are interconnected via 2x10Gb ethernet.

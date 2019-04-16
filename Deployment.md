@@ -45,6 +45,12 @@ Before deploying the first compute nodes, it's important to build all update rol
 
 Brain is meant to accommodate a wide assortment of use cases, and user requirements. Among those requirements is the ability to use graphical applications, such as RStudio. To meet hose graphical needs, X2Go is installed on the head node. The install process is covered in a detail on the [X2Go Install](https://github.com/deohs/ehbrain/wiki/X2Go-Install) page.
 
+## Development Packages
+
+By default, Rocks installs a rather extensive assortment of libraries and packages. However, there a few additional development packages we need when building software.
+
+    yum install readline-devel gmp-devel mpgfr-devel libmpc-devel
+
 ## Computing nodes
 
 ### UEFI Boot

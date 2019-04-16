@@ -65,3 +65,7 @@ Computing nodes should be configured to boot using UEFI. The necessary settings 
   * Boot mode select: UEFI  	
   * Boot Option #1: UEFI Network
   * Boot Option #2: UEFI Hard Disk
+
+### Node Configuration
+
+Before deploying any computing nodes, we need to customize our node configuration. For maintenance purposes, we'll track our extend-compute.xml file within this Git repository. For additional guidance, please review the [Node Customization](https://github.com/deohs/ehbrain/wiki/Customizing-Node-Configuration) page.

@@ -13,6 +13,30 @@ The CentOS 7 doesn't ship with the latest version of the Intel i40e kernel modul
 
 **NOTE:** The above steps must be performed after any kernel upgrades. First reboot into the new kernel, build the module, then reboot.
 
+## Enable Jumbo Frames
+
+The cluster private network is used for NFS, MPI, and other intracluster communications. For improved performance, jumbo frames should be enabled on the private network.
+
+    rocks set network mtu private mtu=9000
+
+## Enable Network Bonding
+
+During the Rocks 7 installation, create a network bond for the public interface. The installer will give you several options for the bond, change the defaults to match the following.
+
+* miimon: 100
+* mode: 802.3ad
+* lacp_rate: fast
+* xmit_hash_policy: layer3+4
+
+The settings can also be changed after installation, by editing the config file directly, /etc/sysconfig/network-scripts/ifcfg-Bond_connection_1.
+
+For the private interface, bonding must be configured after installation.
+
+    rocks list host interface deohs-brain
+    rocks add host bonded deohs-brain channel=bond1 interfaces=enp175s0f0,enp175s0f1 ip=10.64.200.1 network=private
+    rocks set host interface options deohs-brain bond1 options="miimon=100 mode=802.3ad lacp_rate=fast xmit_hash_policy=layer3+4"
+    rocks sync host network deohs-brain
+
 ## Computing nodes
 
 ### UEFI Boot

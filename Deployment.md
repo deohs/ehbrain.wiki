@@ -37,6 +37,10 @@ For the private interface, bonding must be configured after installation.
     rocks set host interface options deohs-brain bond1 options="miimon=100 mode=802.3ad lacp_rate=fast xmit_hash_policy=layer3+4"
     rocks sync host network deohs-brain
 
+## Updates
+
+Before deploying the first compute nodes, it's important to build all update rolls, and apply them to the head node. This will avoid the need to redeploy any compute nodes, after the rolls are built. The update process is covered in detail on the [Updating](https://github.com/deohs/ehbrain/wiki/Updating) page.
+
 ## Computing nodes
 
 ### UEFI Boot

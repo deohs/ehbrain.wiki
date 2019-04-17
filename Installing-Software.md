@@ -8,6 +8,10 @@ As the name implies, an Environment Modules configures the environment variables
 
 Admins should install software in the cluster-wide shared location /share/apps/. For organizational purposes, software should be grouped by vendor, or other logical grouping. For example, R and RStudio would be installed within /share/apps/R/.
 
-As for the actual install process, all software should be installed via the head node. For precompiled applications, simply unzip the application into a version specific directory. For example, /share/apps/HISAT2/hisat2-2.1.0/. For applications that must compiled, you will need to set a version specific install prefix in the configure script or Makefile. If the compiled software requires any additional libraries provided by another Module, be sure to load the Module during compiling, and make note of it.
+As for the actual install process, all software should be installed via the head node. For precompiled applications, simply unzip the application into a version specific directory. For example, /share/apps/HISAT2/hisat2-2.1.0/. For applications that must compiled, you will need to set a version specific install prefix in the configure script or Makefile. If the compiled software requires any additional libraries provided by another Environment Module, be sure to load the Environment Module during compiling, and make note of it.
+
+#### modulefiles
+
+Once the application or library has been installed, you need to prepare a modulefile for it. The modulefile specifies what environment modifications are necessary to use the application. It can also contain additional information such as software description, dependencies, and help.
 
 ## Conda Environments

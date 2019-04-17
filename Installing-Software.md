@@ -12,6 +12,15 @@ As for the actual install process, all software should be installed via the head
 
 #### modulefiles
 
-Once the application or library has been installed, you need to prepare a modulefile for it. The modulefile specifies what environment modifications are necessary to use the application. It can also contain additional information such as software description, dependencies, and help.
+Once the application or library has been installed, you need to prepare a modulefile for it. The modulefile specifies what environment modifications are necessary to use the application. It can also contain additional information such as software description, dependencies, and help. Like applications, the modulefiles should be organized, and given version specific names. For example, the modulefile for R-3.5.3, is located at /share/apps/modulefiles/R/R-3.5.3.
+
+For many applications, modulefiles are fairly simple. In most cases, they simply need to update the PATH variable. However, some applications may include MAN pages, which can be added to the MANPATH. An example, of such a modulefile is below:
+
+    #%Module 1.0
+    #
+    # R-3.5.3
+    #
+    prepend-path            PATH            /share/apps/R/R-3.5.3/bin
+    prepend-path            MANPATH         /share/apps/R/R-3.5.3/share/man/
 
 ## Conda Environments

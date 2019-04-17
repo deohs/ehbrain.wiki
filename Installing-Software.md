@@ -37,6 +37,17 @@ Some software may need to add variables to the environment, rather than simply m
 
 Conda Environments are created using the conda utility included with Anaconda and Miniconda Python distributions. However, the environments aren't limited to Python, they can contain other languages (such as R), and other software. One major difference between Conda and Environment Modules, is the software installation process. The conda utility is also a package manger, enabling you to install software from various Conda compatible software repositories. As a package manager, conda will resolve any software dependencies for you. Thus reducing the steps involved in installing complex software packages, such as QIIME.
 
+While a conda environment can support multiple applications, ideally the environment should be dedicated to one application or software bundle. This will ensure that you don't run into dependency issues, where one application may require a different library or package version. As with Environment Modules, the environment should be named after the application and version installed within it. That way, you can switch versions at ease.
+
+### Installing Software was an Admin
+
+As with other software, cluster-wide conda environments should be installed in /share/apps/. They should be grouped by vendor or other logical grouping, and named after the specific version within them. For example, if you wanted to install Sumaclust 1.0.31, you could place it in /share/apps/Sumaclust/sumaclust-1.0.31. See below for an example:
+
+    /share/apps/Anaconda/Miniconda3-4.5.12/bin/conda create --prefix /share/apps/Sumaclust/sumaclust-1.0.31
+    source /share/apps/Anaconda/Miniconda3-4.5.12/bin/activate /share/apps/Sumaclust/sumaclust-1.0.31
+    conda install -c bioconda sumaclust
+    source /share/apps/Anaconda/Miniconda3-4.5.12/bin/deactivate
+
 ### Using Environment Modules with Conda Environments
 
 Environment Modules shouldn't be used to load a conda environment. The conda utility makes many changes to the environment, and shell which can't be easily reproduced using an Environment Module. As an alternative, a modulefile should be created to advertise the existence of the conda environment, and provide help in activating it. For example:

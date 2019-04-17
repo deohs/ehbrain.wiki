@@ -1,6 +1,8 @@
 Brain is accessible via SSH (command-line) and X2Go (graphical environment). For tasks involving batch operations, SSH connections are preferred. You simply connect, queue your job, and logout. For interactive operations, the method of connection will depend on the software you wish to use. If your toolchain (or pipeline) is consists of command-line software, SSH may offer a better (more responsive) experience. However, if you need to use a graphical application, such as RStudio, you'll need to use X2Go.
 
-Regardless of the method you use, for interactive sessions, a session is typically limited to running one job at a time. However, you may run multiple jobs under the same session, if you use a utility like [Screen](https://www.gnu.org/software/screen/) within the session.
+**NOTE:** Regardless of the method you use, for interactive sessions, a session is typically limited to running one job at a time. However, you may run multiple jobs under the same session, if you use a utility like [Screen](https://www.gnu.org/software/screen/) within the session.
+
+For security purposes, access to Brain is restricted by user, group, and IP address. Direct access is permitted from DEOHS desktop computers, and remote computing environments. For off-campus access, you'll need to establish an SSH session via Vector, either as a shell or tunnel.
 
 ## SSH
 

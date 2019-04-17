@@ -39,3 +39,7 @@ A compute node can be updated using the same method as the head node. However, t
 
     rocks set host boot compute-0-0 action=install
     ssh compute-0-0 "shutdown -r now"
+
+Once the node has finished reinstalling, you'll need to update the SSH host key cache:
+
+    rocks sync config

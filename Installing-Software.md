@@ -47,7 +47,7 @@ As with other software, cluster-wide conda environments should be installed in /
 
         /share/apps/Anaconda/Miniconda3-4.5.12/bin/conda create --prefix /share/apps/Sumaclust/sumaclust-1.0.31
 
-2. Activate the sumacluster-1.0.31 environment, enabling you to run commands within it
+2. Activate the sumaclust-1.0.31 environment, enabling you to run commands within it
 
         source /share/apps/Anaconda/Miniconda3-4.5.12/bin/activate /share/apps/Sumaclust/sumaclust-1.0.31
 

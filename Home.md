@@ -8,6 +8,11 @@ Brain users can contact EHIT for assistance in getting connected, installing sof
 
 ## Additional Resources
 
+### Unix / Linux
+
+* [UNIX / Linux Tutorial for Beginners](http://www.ee.surrey.ac.uk/Teaching/Unix/)
+* [The Unix Shell](https://swcarpentry.github.io/shell-novice/)
+
 ### Rocks
 
 * [Base Users Guide](http://central-7-0-x86-64.rocksclusters.org/roll-documentation/base/7.0/)

@@ -8,3 +8,7 @@ This Wiki will serve as the primary source for cluster documentation. It will be
 
 * [Base Users Guide](http://central-7-0-x86-64.rocksclusters.org/roll-documentation/base/7.0/)
 * [Grid Engine Users Guide](http://central-7-0-x86-64.rocksclusters.org/roll-documentation/sge/7.0/)
+
+### Conda (including Anaconda and Miniconda)
+
+* [Conda User Guide](https://docs.conda.io/projects/conda/en/latest/user-guide/index.html)

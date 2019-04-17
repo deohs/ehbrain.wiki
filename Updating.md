@@ -14,7 +14,7 @@ A point release upgrade, will upgrade the CentOS distribution from 7.4 to 7.6. I
 
 ### Point Release Update
 
-A point release update, includes all relevant updates for a specific point release, such as 7.6.1810.
+A point release update, includes all updates up to the current date for a specific point release, such as 7.6.1810. To reduce confusion, the roll name should include both the point release, and date it was made. For example, the update roll generated on 2019-04-03 for 7.6.1810 would be named CentOS_7_6_1810_Update_2019_04_03.
 
     rocks create mirror http://centos.s.uw.edu/centos/7.6.1810/updates/x86_64/Packages/ rollname=CentOS_7_6_1810_Update_2019_04_03
     rocks add roll CentOS_7_6_1810_Update_2019_04_03-7.0-0.x86_64.disk1.iso

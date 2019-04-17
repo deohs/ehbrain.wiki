@@ -12,6 +12,7 @@ This Wiki will serve as the primary source for cluster documentation. It will be
 ### Conda (including Anaconda and Miniconda)
 
 * [Conda User Guide](https://docs.conda.io/projects/conda/en/latest/user-guide/index.html)
+* [Using Bioconda](https://bioconda.github.io/)
 
 ### Environment Modules
 

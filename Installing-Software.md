@@ -36,3 +36,27 @@ Some software may need to add variables to the environment, rather than simply m
 ## Conda Environments
 
 Conda Environments are created using the conda utility included with Anaconda and Miniconda Python distributions. However, the environments aren't limited to Python, they can contain other languages (such as R), and other software. One major difference between Conda and Environment Modules, is the software installation process. The conda utility is also a package manger, enabling you to install software from various Conda compatible software repositories. As a package manager, conda will resolve any software dependencies for you. Thus reducing the steps involved in installing complex software packages, such as QIIME.
+
+### Using Environment Modules with Conda Environments
+
+Environment Modules shouldn't be used to load a conda environment. The conda utility makes many changes to the environment, and shell which can't be easily reproduced using an Environment Module. As an alternative, a modulefile should be created to advertise the existence of the conda environment, and provide help in activating it. For example:
+
+    #%Module 1.0
+    #
+    # fishtaco-1.1.1
+    #
+    proc ModulesHelp { } {
+        puts stderr "\tActivate Anaconda or Miniconda before using FishTaco"
+        puts stderr ""
+        puts stderr "\t\tmodule load Anaconda/Miniconda3-4.5.12"
+        puts stderr ""
+        puts stderr "\tActivate the FishTaco conda environment with:"
+        puts stderr ""
+        puts stderr "\t\tconda activate /share/apps/FishTaco/fishtaco-1.1.1"
+        puts stderr ""
+        puts stderr "\tDeactivate FishTaco before using other Python environments:"
+        puts stderr "\t\tdeactivate"
+        puts stderr "\t\tmodule unload FishTaco/fishtaco-1.1.1"
+    }
+
+    ModulesHelp

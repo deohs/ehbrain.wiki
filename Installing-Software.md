@@ -23,4 +23,14 @@ For many applications, modulefiles are fairly simple. In most cases, they simply
     prepend-path            PATH            /share/apps/R/R-3.5.3/bin
     prepend-path            MANPATH         /share/apps/R/R-3.5.3/share/man/
 
+Some software may need to add variables to the environment, rather than simply modify paths. For example, the Java Development Kit needs to create the JAVA_HOME variable. Example below:
+
+    #%Module 1.0
+    #
+    # JDK-8.0.202
+    #
+    prepend-path            PATH            /share/apps/Java/zulu8.36.0.1-ca-jdk8.0.202-linux_x64/bin
+    prepend-path            MANPATH         /share/apps/Java/zulu8.36.0.1-ca-jdk8.0.202-linux_x64/share/man/
+    setenv                  JAVA_HOME       /share/apps/Java/zulu8.36.0.1-ca-jdk8.0.202-linux_x64/
+
 ## Conda Environments

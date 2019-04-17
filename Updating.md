@@ -32,3 +32,10 @@ Updating the head node is simply a matter of running yum, and rebooting.
     yum check-update
     yum update
     reboot
+
+### Compute Nodes
+
+A compute node can be updated using the same method as the head node. However, the preferred way is to simply redeploy or reinstall the node. Nodes can be reinstalled remotely, and the process is completely autonomous. Below is an example of reinstalling the node compute-0-0:
+
+    rocks set host boot compute-0-0 action=install
+    ssh compute-0-0 "shutdown -r now"

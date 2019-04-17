@@ -3,4 +3,5 @@
   * [Node Config](https://github.com/deohs/ehbrain/wiki/Customizing-Node-Configuration)
   * [Updating](https://github.com/deohs/ehbrain/wiki/Updating)
   * [X2Go](https://github.com/deohs/ehbrain/wiki/X2Go-Install)
+  * [Installing Software](https://github.com/deohs/ehbrain/wiki/Installing-Software)
 * User Guide

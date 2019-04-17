@@ -43,10 +43,21 @@ While a conda environment can support multiple applications, ideally the environ
 
 As with other software, cluster-wide conda environments should be installed in /share/apps/. They should be grouped by vendor or other logical grouping, and named after the specific version within them. For example, if you wanted to install Sumaclust 1.0.31, you could place it in /share/apps/Sumaclust/sumaclust-1.0.31. See below for an example:
 
-    /share/apps/Anaconda/Miniconda3-4.5.12/bin/conda create --prefix /share/apps/Sumaclust/sumaclust-1.0.31
-    source /share/apps/Anaconda/Miniconda3-4.5.12/bin/activate /share/apps/Sumaclust/sumaclust-1.0.31
-    conda install -c bioconda sumaclust
-    source /share/apps/Anaconda/Miniconda3-4.5.12/bin/deactivate
+1. Use conda to create the sumaclust-1.0.31 environment
+
+        /share/apps/Anaconda/Miniconda3-4.5.12/bin/conda create --prefix /share/apps/Sumaclust/sumaclust-1.0.31
+
+2. Activate the sumacluster-1.0.31 environment, enabling you to run commands within it
+
+        source /share/apps/Anaconda/Miniconda3-4.5.12/bin/activate /share/apps/Sumaclust/sumaclust-1.0.31
+
+3. Install sumaclust from the Bioconda repository
+
+        conda install -c bioconda sumaclust
+
+4. Finally, deactivate (exit) the conda environment
+
+        source /share/apps/Anaconda/Miniconda3-4.5.12/bin/deactivate
 
 ### Using Environment Modules with Conda Environments
 

@@ -5,7 +5,7 @@
   * [X2Go](https://github.com/deohs/ehbrain/wiki/X2Go-Install)
   * [Installing Software](https://github.com/deohs/ehbrain/wiki/Installing-Software)
 * User Guide
-  * Connecting
+  * [Connecting](https://github.com/deohs/ehbrain/wiki/Connecting-to-Brain)
   * Transferring Data
   * Software
     * Using

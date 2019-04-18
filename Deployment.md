@@ -70,7 +70,7 @@ Computing nodes should be configured to boot using UEFI. The necessary settings 
 
 Before deploying any computing nodes, we need to customize our node configuration. For maintenance purposes, we'll track our extend-compute.xml file within this Git repository. For additional guidance, please review the [Node Customization](https://github.com/deohs/ehbrain/wiki/Customizing-Node-Configuration) page.
 
-### Additional NICs detected as compute nodes
+### Additional NICs Detected as Compute Nodes
 
 Each compute node has 2x interfaces on the cluster communications network. During initial provisioning, the NICs aren't bonded (due to limitations in PXE). As a result, during startup, the second NIC may attempt a DHCP request, resulting in Rocks detecting an additional compute node. These false nodes can be identified by the fact they never completed kickstart, and have 1 CPU. If any of these appear, they should be deleted:
 

@@ -50,4 +50,7 @@ Using the SFTP client of your choice (we typically install FileZilla or CyberDuc
 * Username: UW NetID
 * Password: UW NetID Password
 
+* [FileZilla Tutorial](https://wiki.filezilla-project.org/FileZilla_Client_Tutorial_(en))
+* [Cyberduck Quick Reference](https://trac.cyberduck.io/raw-attachment/wiki/help/en/Cyberduck%20Quick%20Reference.pdf)
+
 ## Aspera

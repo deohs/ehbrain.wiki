@@ -16,7 +16,7 @@ Unloading an environment (removing an application or library from your path):
 
 Viewing an Environment Module's help information (not all environments contain help information):
 
-   module help FishTaco/fishtaco-1.1.1
+    module help FishTaco/fishtaco-1.1.1
 
 ### Group or User Specific (Installed by a User or Group)
 

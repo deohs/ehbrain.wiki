@@ -42,7 +42,7 @@ Exit the SFTP session:
 
 ### Desktop (or Laptop) Initiated
 
-Using the SFTP client of your choice (we typically install FileZilla or CyberDuck), you'll want to establish an SFTP connection to brain. You'll find the connection settings below:
+Using the SFTP client of your choice (we typically install FileZilla or CyberDuck), you'll want to establish an SFTP connection to brain. Most desktop SFTP clients work the same, with a simple drag and drop interface, much like Windows Explorer. You'll find the connection settings below:
 
 * Protocol: SFTP
 * Host (or Server): brain.deohs.washington.edu

@@ -10,6 +10,8 @@ Scratch is conveniently located at /scratch.
 
 ## Scheduling a Job
 
+**IMPORTANT:** When scheduling a compute job, you must specify the amount CPU/Memory your job will require. If your job exceeds those limits, the scheduler may terminate your job without warning.
+
 ### Terms
 
 **PE (Parallel Environment)**
@@ -18,8 +20,6 @@ There two types of parallel environments on Brain: MPI and SMP.
 
 * mpi: Jobs utilizing MPI (typically distributed across nodes)
 * smp: Jobs utilizing 1 or more CPU cores on a single node
-
-**NOTE:** When scheduling a compute job, you must specify the amount CPU/Memory your job will require. If your job exceeds those limits, the scheduler may terminate your job without warning.
 
 ### Batch
 

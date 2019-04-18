@@ -1,8 +1,8 @@
 * Admin Guide
   * [Deployment](https://github.com/deohs/ehbrain/wiki/Deployment)
-  * [Node Config](https://github.com/deohs/ehbrain/wiki/Customizing-Node-Configuration)
+    * [Node Config](https://github.com/deohs/ehbrain/wiki/Customizing-Node-Configuration)
+    * [X2Go](https://github.com/deohs/ehbrain/wiki/X2Go-Install)
   * [Updating](https://github.com/deohs/ehbrain/wiki/Updating)
-  * [X2Go](https://github.com/deohs/ehbrain/wiki/X2Go-Install)
   * [Installing Software](https://github.com/deohs/ehbrain/wiki/Installing-Software)
 * User Guide
   * [Connecting](https://github.com/deohs/ehbrain/wiki/Connecting-to-Brain)

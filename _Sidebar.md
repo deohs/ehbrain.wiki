@@ -14,4 +14,6 @@
   * Software
     * [Using](https://github.com/deohs/ehbrain/wiki/Using-Software)
     * [Installing](https://github.com/deohs/ehbrain/wiki/Installing-Software)
-  * [Running a Job](https://github.com/deohs/ehbrain/wiki/Running-a-Compute-Job)
+  * Jobs
+    * [Running](https://github.com/deohs/ehbrain/wiki/Running-a-Compute-Job)
+    * Monitoring

@@ -2,6 +2,16 @@ Brain is a small computing cluster running [Rocks 7](http://www.rocksclusters.or
 
 This Wiki will serve as the primary source for cluster documentation. It will be divided into two major topic groups, cluster administration, and end-user tasks. In cases where a topic must reference potentially sensitive information, that information should be stored on the [DEOHS Portal](https://portal.deohs.washington.edu/), and a reference link provided.
 
+## FAQ
+
+### How do I access /projects or /bigdata?
+
+Brain doesn't have access to the department's main network storage. You will need to transfer any data or code you are working on to Brain. Once you are no longer working a particular dataset on Brain, you should remove the dataset from your Brain account.
+
+### How do I access R Studio?
+
+R Studio Desktop is installed on Brain. You'll need to connect to the cluster using X2Go. Once connected request an interactive computing session, and activate the R and R Studio environments.
+
 ## Getting Help
 
 Brain users can contact EHIT for assistance in getting connected, installing software, etc. The primary means of contact is via email to ehit[at]uw.edu (replace the [at] with @). Additional contact methods can be found on [Portal](https://portal.deohs.washington.edu/getting-computer-help).

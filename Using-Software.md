@@ -56,14 +56,14 @@ If you are using the system-wide Miniconda install for building and managing you
 
 By loading the system-wide Miniconda install, you have added the conda utility to your path. You can now activate the environment with:
 
-   conda activate /home/jtyocum/my-conda-environment
+    conda activate /home/jtyocum/my-conda-environment
 
 Once you are finished using the conda environment, you'll need to deactivate it:
 
-   deactivate
+    deactivate
 
 If you are done using conda for this session, unload Miniconda:
 
-   module unload Anaconda/Miniconda3-4.5.12
+    module unload Anaconda/Miniconda3-4.5.12
 
 ## Unmanaged Software

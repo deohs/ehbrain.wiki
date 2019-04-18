@@ -19,7 +19,11 @@ Scratch is conveniently located at /scratch.
 ### Interactive
 
 
-    qlogin -q YOURQUEUE.q -pe SLOTS
+    qlogin -q YOURQUEUE.q -pe PE SLOTS
+
+* PE
+  * mpi: Jobs utilizing MPI (typically distributed across nodes)
+  * smp: Jobs utilizing 1 or more CPU cores on a single node
 
 ## Monitoring Resources
 

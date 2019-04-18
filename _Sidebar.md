@@ -15,5 +15,6 @@
     * [Using](https://github.com/deohs/ehbrain/wiki/Using-Software)
     * [Installing](https://github.com/deohs/ehbrain/wiki/Installing-Software)
   * Jobs
-    * [Running](https://github.com/deohs/ehbrain/wiki/Running-a-Compute-Job)
-    * Monitoring
+    * [Scratch Space](https://github.com/deohs/ehbrain/wiki/Running-a-Compute-Job#scratch-space)
+    * [Running](https://github.com/deohs/ehbrain/wiki/Running-a-Compute-Job#scheduling-a-job)
+    * [Monitoring](https://github.com/deohs/ehbrain/wiki/Running-a-Compute-Job#monitoring-resources)

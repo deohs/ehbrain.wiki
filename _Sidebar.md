@@ -8,6 +8,6 @@
   * [Connecting](https://github.com/deohs/ehbrain/wiki/Connecting-to-Brain)
   * [Transferring Data](https://github.com/deohs/ehbrain/wiki/Transferring-Data-to-Brain)
   * Software
-    * Using
+    * [Using](https://github.com/deohs/ehbrain/wiki/Using-Software)
     * Installing
   * Running a Job

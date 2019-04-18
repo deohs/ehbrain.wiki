@@ -6,7 +6,8 @@
   * [Installing Software](https://github.com/deohs/ehbrain/wiki/Installing-Software)
 * User Guide
   * [Connecting](https://github.com/deohs/ehbrain/wiki/Connecting-to-Brain)
-  * Transferring Data
+  * [Transferring Data](https://github.com/deohs/ehbrain/wiki/Transferring-Data-to-Brain)
   * Software
     * Using
     * Installing
+  * Running a Job

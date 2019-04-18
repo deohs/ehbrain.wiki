@@ -50,4 +50,20 @@ If at any point you wish to review the above help message, you can access it wit
 
 ### Group or User Specific (Installed by a User or Group)
 
+If you are using the system-wide Miniconda install for building and managing your environments, load that first:
+
+    module load Anaconda/Miniconda3-4.5.12
+
+By loading the system-wide Miniconda install, you have added the conda utility to your path. You can now activate the environment with:
+
+   conda activate /home/jtyocum/my-conda-environment
+
+Once you are finished using the conda environment, you'll need to deactivate it:
+
+   deactivate
+
+If you are done using conda for this session, unload Miniconda:
+
+   module unload Anaconda/Miniconda3-4.5.12
+
 ## Unmanaged Software

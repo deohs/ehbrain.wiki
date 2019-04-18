@@ -12,6 +12,14 @@ Connecting to a remote host:
 
     sftp USERNAME@HOST
 
+Change remote directory (change which directory you are in on the remote host):
+
+    cd /go/to/dir
+
+Change local directory (change which directory you are in on Brain):
+
+    lcd /go/to/dir
+
 Download the file:
 
     get file.txt

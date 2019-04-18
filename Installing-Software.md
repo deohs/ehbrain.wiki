@@ -59,6 +59,10 @@ As with other software, cluster-wide conda environments should be installed in /
 
         source /share/apps/Anaconda/Miniconda3-4.5.12/bin/deactivate
 
+### Installing Software as a User
+
+Creating a conda environment as a user is the same process as an admin. The only difference between them, is the path the environment is stored in. For users, the conda environment will be located within your home directory. We recommend storing them together in a logical location, such as /home/youruser/conda_env/my-app-environment.
+
 ### Using Environment Modules with Conda Environments
 
 Environment Modules shouldn't be used to load a conda environment. The conda utility makes many changes to the environment, and shell which can't be easily reproduced using an Environment Module. As an alternative, a modulefile should be created to advertise the existence of the conda environment, and provide help in activating it. For example:

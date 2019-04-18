@@ -54,5 +54,6 @@ Below are some tutorials / guides for common desktop SFTP clients:
 
 * [FileZilla Tutorial](https://wiki.filezilla-project.org/FileZilla_Client_Tutorial_(en))
 * [Cyberduck Quick Reference](https://trac.cyberduck.io/raw-attachment/wiki/help/en/Cyberduck%20Quick%20Reference.pdf)
+* [WinSCP Quick Start Guide](https://winscp.net/eng/docs/getting_started)
 
 ## Aspera

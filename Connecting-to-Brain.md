@@ -12,4 +12,9 @@ SSH is the primary means of accessing Brain. You are free to use any SSH client 
 * Username: Your UW NetID
 * Password: Your UW NetID Password
 
+Below are some guides on using common SSH clients:
+
+* [PuTTY: Getting Started](https://the.earth.li/~sgtatham/putty/0.71/htmldoc/Chapter2.html#gs)
+* [How to SSH on Mac with the Native SSH Client](http://osxdaily.com/2017/04/28/howto-ssh-client-mac/)
+
 ## X2Go

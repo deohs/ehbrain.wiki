@@ -26,3 +26,8 @@ Brain users can contact EHIT for assistance in getting connected, installing sof
 ### Environment Modules
 
 * [Environment Modules](https://modules.readthedocs.io/en/latest/)
+
+### R
+
+* [The R Manuals](https://cran.r-project.org/manuals.html)
+* [R Documentation](https://www.rdocumentation.org/)

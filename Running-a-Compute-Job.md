@@ -20,3 +20,6 @@ Scratch is conveniently located at /scratch.
 
 
     qlogin -q YOURQUEUE.q -pe SLOTS
+
+## Monitoring Resources
+

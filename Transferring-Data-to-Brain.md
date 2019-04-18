@@ -6,6 +6,32 @@ SFTP will likely be your most common method of data transfer. Using SFTP, you ca
 
 ### Cluster Initiated
 
+When establishing an SFTP session from the cluster, it's best to do so from the head node. This offer the best performance when accessing files on the cluster's storage system. For SFTP connections, you can use the builtin "sftp" command line client. Here's how:
+
+Connecting to a remote host:
+
+    sftp USERNAME@HOST
+
+Download the file:
+
+    get file.txt
+
+Download a directory (recursive download):
+
+    get -r dir_i_want
+
+Upload a file:
+
+    put file.txt
+
+Upload a directory (recursive upload):
+
+    put -r dir_i_want
+
+Exit the SFTP session:
+
+    quit
+
 ### Desktop (or Laptop) Initiated
 
 Using the SFTP client of your choice (we typically install FileZilla or CyberDuck), you'll want to establish an SFTP connection to brain. You'll find the connection settings below:

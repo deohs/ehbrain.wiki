@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/deohs/ehbrain/wiki)
   * [FAQ](https://github.com/deohs/ehbrain/wiki#faq)
   * [Getting Help](https://github.com/deohs/ehbrain/wiki#getting-help)
   * [Additional Resources](https://github.com/deohs/ehbrain/wiki#additional-resources)

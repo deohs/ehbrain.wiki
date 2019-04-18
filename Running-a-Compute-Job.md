@@ -6,6 +6,8 @@ Ideally, you should aim to work towards converting as many of your tasks to batc
 
 ## Batch
 
+**NOTE:** For long running (several days or weeks) batch jobs, your job should be designed to save checkpoints that it can resume from. That way, in the event the job is terminated due resource usage, node crash, etc. you don't lose all of your work.
+
 ## Interactive
 
 

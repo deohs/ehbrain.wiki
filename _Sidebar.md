@@ -1,3 +1,7 @@
+* Home
+  * [FAQ](https://github.com/deohs/ehbrain/wiki#faq)
+  * [Getting Help](https://github.com/deohs/ehbrain/wiki#getting-help)
+  * [Additional Resources](https://github.com/deohs/ehbrain/wiki#additional-resources)
 * Admin Guide
   * [Deployment](https://github.com/deohs/ehbrain/wiki/Deployment)
     * [Node Config](https://github.com/deohs/ehbrain/wiki/Customizing-Node-Configuration)

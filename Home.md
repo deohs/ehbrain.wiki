@@ -12,6 +12,17 @@ Brain doesn't have access to the department's main network storage. You will nee
 
 R Studio Desktop is installed on Brain. You'll need to connect to the cluster using X2Go. Once connected request an interactive computing session, and activate the R and R Studio environments.
 
+### I can't connect to database XXX... 
+
+The problem is most likely, one of the following:
+
+1. You need to specify the full hostname of the database server you wish to reach.
+2. The database server firewall isn't configured to allow access from Brain.
+3. Your database user account isn't authorized to access the database from Brain.
+
+If the problem isn't the hostname, you'll need to contact EHIT for assistance.
+
+
 ## Getting Help
 
 Brain users can contact EHIT for assistance in getting connected, installing software, etc. The primary means of contact is via email to ehit[at]uw.edu (replace the [at] with @). Additional contact methods can be found on [Portal](https://portal.deohs.washington.edu/getting-computer-help).

@@ -31,3 +31,4 @@ Brain users can contact EHIT for assistance in getting connected, installing sof
 
 * [The R Manuals](https://cran.r-project.org/manuals.html)
 * [R Documentation](https://www.rdocumentation.org/)
+* [R Studio: Online Learning](https://www.rstudio.com/online-learning/)

@@ -23,3 +23,6 @@ Scratch is conveniently located at /scratch.
 
 ## Monitoring Resources
 
+List jobs you have running:
+
+    qstat

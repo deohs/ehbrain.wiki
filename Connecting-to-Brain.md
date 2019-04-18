@@ -17,4 +17,6 @@ Below are some guides on using common SSH clients:
 * [PuTTY: Getting Started](https://the.earth.li/~sgtatham/putty/0.71/htmldoc/Chapter2.html#gs)
 * [How to SSH on Mac with the Native SSH Client](http://osxdaily.com/2017/04/28/howto-ssh-client-mac/)
 
+**NOTE:** If you find that your SSH session disconnects after being idle for a period of time, you can try enabling the keepalive feature of your SSH client. In PuTTY, you'll find this under Connection > "Sending of null packets to keep session active". A setting of 300 to 600 seconds is reasonable.
+
 ## X2Go

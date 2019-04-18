@@ -5,3 +5,6 @@ Ideally, you should aim to work towards converting as many of your tasks to batc
 ## Batch
 
 ## Interactive
+
+
+    qlogin -q YOURQUEUE.q -pe SLOTS

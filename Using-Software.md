@@ -24,6 +24,30 @@ Viewing an Environment Module's help information (not all environments contain h
 
 ### System-wide (Installed by an Admin)
 
+System-wide conda environments are advertised using Environment Modules. When loading the module, a help screen will be displayed providing guidance on how to activate the conda environment. For demonstration, let's load the fishtaco-1.1.1 environment:
+
+    module load FishTaco/fishtaco-1.1.1
+
+The following help screen will appear:
+
+            Activate Anaconda or Miniconda before using FishTaco
+
+                    module load Anaconda/Miniconda3-4.5.12
+
+            Activate the FishTaco conda environment with:
+
+                    conda activate /share/apps/FishTaco/fishtaco-1.1.1
+
+            Deactivate FishTaco before using other Python environments:
+                    deactivate
+                    module unload FishTaco/fishtaco-1.1.1
+
+Based on the help screen, we know we'll need to load the Anaconda/Miniconda3-4.5.12 environment, and then use it to activate the fishtaco-1.1.1 conda environment. When done, we'll need to deactivate the conda environment, and for housekeeping purposes, unload the fishtaco-1.1.1 Environment Module.
+
+If at any point you wish to review the above help message, you can access it with:
+
+    module help FishTaco/fishtaco-1.1.1
+
 ### Group or User Specific (Installed by a User or Group)
 
 ## Unmanaged Software

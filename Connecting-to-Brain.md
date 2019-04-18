@@ -6,4 +6,10 @@ For security purposes, access to Brain is restricted by user, group, and IP addr
 
 ## SSH
 
+SSH is the primary means of accessing Brain. You are free to use any SSH client you like. For Windows users, this will typically be PuTTY. For Apple users, the builtin OpenSSH client is most popular.
+
+* Host / Server: brain.deohs.washington.edu
+* Username: Your UW NetID
+* Password: Your UW NetID Password
+
 ## X2Go

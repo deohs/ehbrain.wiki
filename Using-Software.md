@@ -1,4 +1,4 @@
-On Brain there are 3 distinct ways of running software: Environment Modules, Conda Environments, and "unmanaged software". Within these groupings, there are two types of software installs system-wide, and user/group. A system-wide install, is one available to every user of the cluster, and was installed by a system admin. In comparison, a user/group install, is an install that was performed by a user or group into their own directory.
+On Brain there are 4 distinct ways of running software: Environment Modules, Conda Environments, System Software, and "unmanaged software". Within these groupings, there are two types of software installs system-wide, and user/group. A system-wide install, is one available to every user of the cluster, and was installed by a system admin. In comparison, a user/group install, is an install that was performed by a user or group into their own directory.
 
 ## Environment Modules
 
@@ -66,4 +66,14 @@ If you are done using conda for this session, unload Miniconda:
 
     module unload Anaconda/Miniconda3-4.5.12
 
+## System Software
+
+System software are applications or libraries installed within the global path or environment. They are always accessible, unless another environment overrides them. Using system software is easy, simply run the command. For example, to use the nano text editor:
+
+    nano test_file.txt
+
 ## Unmanaged Software
+
+Unmanaged software are applications or libraries that are installed outside of the global path, and not contained within an Environment Module or Conda Environment. Running these applications can vary, as they may depend on additional environment variables. However, for most applications, it's simply a matter of using their full path. For example:
+
+    /home/jtyocum/local_R/R-3.4.0/bin/R

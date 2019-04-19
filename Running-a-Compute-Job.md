@@ -2,17 +2,7 @@ Brain supports two types of computing jobs: batch and interactive. What type of 
 
 Ideally, you should aim to work towards converting as many of your tasks to batch jobs. With batch jobs, you help maximize the cluster resource utilization, by allowing the job scheduler to start your task as soon resources are available. In other words, you don't have to be around to start / stop the job, the scheduler will do this automatically, with the goal of getting every job done as soon as it can.
 
-## Scratch Space
-
-Each cluster node is configured with approximately 180GB of high speed scratch space. The scratch space is local to the node itself. For maximum performance, your should job should copy any required data to the local scratch disk during startup. Then as the job processes, it should output to that local scratch disk. Once the job completes, your job should be configured to copy the data from scratch to your home folder. After the copy completes, be sure to cleanup (remove) any files you have on scratch.
-
-Scratch is conveniently located at /scratch.
-
-## Scheduling a Job
-
-**IMPORTANT:** When scheduling a compute job, you must specify the amount CPU/Memory your job will require. If your job exceeds those limits, the scheduler may terminate your job without warning.
-
-### Terms
+## Terms
 
 **PE (Parallel Environment)**
 
@@ -24,6 +14,20 @@ There two types of parallel environments on Brain: MPI and SMP.
 **Slot**
 
 A slot is a fraction of a compute node. From a CPU standpoint, a slot represents 1 virtual CPU core, or hyperthread.
+
+**JOBID**
+
+The resource scheduler assigns a unique ID to every job. You can use the ID number check on job status, terminate the job, etc.
+
+## Scheduling a Job
+
+**IMPORTANT:** When scheduling a compute job, you must specify the amount CPU/Memory your job will require. If your job exceeds those limits, the scheduler may terminate your job without warning.
+
+### Scratch Space
+
+Each cluster node is configured with approximately 180GB of high speed scratch space. The scratch space is local to the node itself. For maximum performance, your should job should copy any required data to the local scratch disk during startup. Then as the job processes, it should output to that local scratch disk. Once the job completes, your job should be configured to copy the data from scratch to your home folder. After the copy completes, be sure to cleanup (remove) any files you have on scratch.
+
+Scratch is conveniently located at /scratch.
 
 ### Batch
 

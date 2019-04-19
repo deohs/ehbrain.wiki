@@ -31,9 +31,11 @@ A slot is a fraction of a compute node. From a CPU standpoint, a slot represents
 
 ### Interactive
 
+Requesting an interactive session on a compute node:
 
     qlogin -q YOURQUEUE.q -pe PE SLOTS
 
+Once your request is submitted, it should be processed in seconds. If there is insufficient available capacity, the resource scheduler will deny your request.
 
 ## Monitoring Resources
 

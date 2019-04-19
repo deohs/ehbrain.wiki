@@ -8,6 +8,12 @@
     * [X2Go](https://github.com/deohs/ehbrain/wiki/X2Go-Install)
   * [Updating](https://github.com/deohs/ehbrain/wiki/Updating)
   * [Installing Software](https://github.com/deohs/ehbrain/wiki/Installing-Software)
+  * Resources
+    * Queues
+    * Monitoring
+  * Accounts
+    * Users
+    * Groups
 * User Guide
   * [Connecting](https://github.com/deohs/ehbrain/wiki/Connecting-to-Brain)
   * [Transferring Data](https://github.com/deohs/ehbrain/wiki/Transferring-Data-to-Brain)

@@ -4,6 +4,10 @@ Ideally, you should aim to work towards converting as many of your tasks to batc
 
 ## Terms
 
+**Queue**
+
+A queue represents a resource allocation. Each group that purchased Brain nodes is provided with a queue allowing them access to resources equal to their purchase.
+
 **PE (Parallel Environment)**
 
 There two types of parallel environments on Brain: MPI and SMP.

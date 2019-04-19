@@ -33,6 +33,25 @@ Scratch is conveniently located at /scratch.
 
 **NOTE:** For long running (several days or weeks) batch jobs, your job should be designed to save checkpoints that it can resume from. That way, in the event the job is terminated due resource usage, node crash, etc. you don't lose all of your work.
 
+A batch job, starts with a job file that defines where (what directory) the job should run, and the amount of resources it requires. A simple example of a script, we'll call test.sh is below:
+
+    #!/bin/bash
+    #
+    #$ -cwd
+    #$ -q YOURQUEUE.q
+    #$ -pe PE SLOTS
+    #$ -S /bin/bash
+
+    date
+    sleep 60
+    date
+
+Once the job script has been created, you can submit it to the scheduler:
+
+    qsub test.sh
+
+Your job will be executed as soon as there is available cluster capacity. For most jobs, this is likely to be immediate. However, if you submit several jobs in within a short period of time, your total resource demand may exceed your queue limit. In which case, some jobs will be delayed while they wait for resources.
+
 ### Interactive
 
 Requesting an interactive session on a compute node:

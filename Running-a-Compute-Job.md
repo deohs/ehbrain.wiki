@@ -21,6 +21,10 @@ There two types of parallel environments on Brain: MPI and SMP.
 * mpi: Jobs utilizing MPI (typically distributed across nodes)
 * smp: Jobs utilizing 1 or more CPU cores on a single node
 
+**Slot**
+
+A slot is a fraction of a compute node. From a CPU standpoint, a slot represents 1 virtual CPU core, or hyperthread.
+
 ### Batch
 
 **NOTE:** For long running (several days or weeks) batch jobs, your job should be designed to save checkpoints that it can resume from. That way, in the event the job is terminated due resource usage, node crash, etc. you don't lose all of your work.

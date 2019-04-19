@@ -36,3 +36,9 @@ There two types of parallel environments on Brain: MPI and SMP.
 List jobs you have running:
 
     qstat
+
+## Managing Jobs
+
+Terminating a running job:
+
+    qdel JOBID

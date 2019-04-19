@@ -41,13 +41,11 @@ Requesting an interactive session on a compute node:
 
 Once your request is submitted, it should be processed in seconds. If there is insufficient available capacity, the resource scheduler will deny your request.
 
-## Monitoring Resources
+## Managing Jobs
 
 List jobs you have running:
 
     qstat
-
-## Managing Jobs
 
 Terminating a running job:
 

@@ -56,13 +56,17 @@ Once the job script has been created, you can submit it to the scheduler:
 
 Your job will be executed as soon as there is available cluster capacity. For most jobs, this is likely to be immediate. However, if you submit several jobs within a short period of time, your total resource demand may exceed your queue limit. In which case, some jobs will be delayed while they wait for resources.
 
-### Interactive
+### Interactive (SSH)
 
 Requesting an interactive session on a compute node:
 
     qlogin -q YOURQUEUE.q -pe PE SLOTS
 
 Once your request is submitted, it should be processed in seconds. If there is insufficient available capacity, the resource scheduler will deny your request.
+
+### Interactive (X2Go)
+
+Running an interactive job via X2Go is almost identical to running one via SSH. The difference is where you run the qlogin command. In an X2Go session, you'll launch xterm (or some other terminal emulator), and then run the qlogin command. At that point, the terminal will contain a session on one of the compute nodes. If you open any other terminal windows, those terminals will not be connected to the compute node.
 
 ## Managing Jobs
 

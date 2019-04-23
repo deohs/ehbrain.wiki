@@ -46,4 +46,8 @@ Once the node has finished reinstalling, you'll need to update the SSH host key 
 
 ## Post Update Issues
 
-net.ipv4.ip_forward = 1
+### IP Forwarding Disabled on Head Node
+
+During an update, you may find that the sysctl.conf on the head node is reset to default. As a result, when the node is rebooted IP forwarding will be disabled, causing the compute nodes to no longer have internet access. This can be fixed by appending the following to /etc/sysctl.conf:
+
+    net.ipv4.ip_forward = 1

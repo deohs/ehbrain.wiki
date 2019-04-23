@@ -20,3 +20,23 @@ Below are some guides on using common SSH clients:
 **NOTE:** If you find that your SSH session disconnects after being idle for a period of time, you can try enabling the keepalive feature of your SSH client. In PuTTY, you'll find this under Connection > "Sending of null packets to keep session active". A setting of 300 to 600 seconds is reasonable.
 
 ## X2Go
+
+### Session
+
+* Session name: Brain
+* Host: brain.deohs.washington.edu
+* Login: Your NetID
+* Session type: ICEWM
+
+If you are connecting from a system other than a DEOHS desktop, you will need to use an SSH tunnel. Check the box "Use Proxy server for SSH connection". Then, under "Proxy server", use the following:
+
+* Type: SSH
+* Host: Tunnel Server is on Portal
+* Same login as on X2Go Server: Checked
+
+### Connection
+
+* Connection speed: WAN
+* Compression: 256-rdp-compressed
+
+**NOTE:** You may want to play with the compression setting to find what works best for you. Keep in mind, some of the options can use a lot of network bandwidth, which may perform poorly when connecting via wifi or from off campus. We recommend the 256-rdp-compressed, as it offers a good balance of low bandwidth, along with great image quality.

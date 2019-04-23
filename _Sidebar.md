@@ -12,8 +12,8 @@
     * Queues
     * Monitoring
   * Accounts
-    * Users
-    * Groups
+    * [Users](https://github.com/deohs/ehbrain/wiki/User-and-Group-Management#users)
+    * [Groups](https://github.com/deohs/ehbrain/wiki/User-and-Group-Management#groups)
 * User Guide
   * [Connecting](https://github.com/deohs/ehbrain/wiki/Connecting-to-Brain)
   * [Transferring Data](https://github.com/deohs/ehbrain/wiki/Transferring-Data-to-Brain)

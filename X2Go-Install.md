@@ -15,3 +15,16 @@ While computing clusters are typically used for batch processing and command-lin
         yum clean all
         yum install x2goserver x2goserver-xsession
         yum install icewm icewm-xdgmenu icewm-clearlooks
+
+4. Edit /etc/ssh/ssh_config on the head node, and add the following:
+
+        ForwardX11Trusted       yes
+
+5. Edit the qlogin configuration on the head node, using the following command:
+
+        qconf -mconf global
+
+    And, make the following changes:
+
+        qlogin_command               /opt/gridengine/bin/rocks-qlogin.sh
+        qlogin_daemon                /usr/sbin/sshd -i

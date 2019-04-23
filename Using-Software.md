@@ -6,6 +6,10 @@ Listing available Environment Modules (available software):
 
     module avail
 
+List currently loaded Environment Modules:
+
+    module list
+
 Loading an environment (adding the application or library to your path):
 
     module load R/R-3.5.3

@@ -36,9 +36,19 @@ Rocks uses the standard Linux groupdel command to delete groups.
 
 ### Adding a User to a Group
 
-Rocks uses the usermod utility to manage user attributes, including their group memberships. In the following example, you could replace "awesome", with a comma delimited list of groups to add the user to.
+There are a couple ways to add a user to a group on Rocks. If you wish to add them to a single group, you can use gpasswd:
 
-    usermod -a -G awesome jtyocum
+    gpasswd -a jtyocum awesome
+
+However, if you want to add them to several groups at once, use usermod:
+
+    usermod -a -G group1,group2,group3 jtyocum
+
+### Removing a User from a Group
+
+Users can be removed from a group using the standard gpasswd utility:
+
+    gpasswd -d jtyocum awesome
 
 ### Sync Group Memberships to Nodes
 

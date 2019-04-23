@@ -28,6 +28,18 @@ Rocks uses the standard Linux groupadd command to create groups.
 
     groupadd awesome
 
+### Delete a Group
+
+Rocks uses the standard Linux groupdel command to delete groups.
+
+    groupdel uncool
+
+### Adding a User to a Group
+
+Rocks uses the usermod utility to manage user attributes, including their group memberships. In the following example, you could replace "awesome", with a comma delimited list of groups to add the user to.
+
+    usermod -a -G awesome jtyocum
+
 ### Sync Group Memberships to Nodes
 
 Rocks stores group memberships locally, and must be synced across the cluster nodes after changes are made.

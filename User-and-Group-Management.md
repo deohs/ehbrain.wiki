@@ -21,3 +21,15 @@ Rocks nodes use a local user database for UID / GID lookups. This database must 
     rocks sync users
 
 ## Groups
+
+### Create a Group
+
+Rocks uses the standard Linux groupadd command to create groups.
+
+    groupadd awesome
+
+### Sync Group Memberships to Nodes
+
+Rocks stores group memberships locally, and must be synced across the cluster nodes after changes are made.
+
+    rocks sync users

@@ -51,6 +51,13 @@ By default, Rocks installs a rather extensive assortment of libraries and packag
 
     yum install readline-devel gmp-devel mpgfr-devel libmpc-devel
 
+## Enable Kerberos Authentication
+
+While Rocks uses a locally maintained database of users and groups, we don't maintain a local password database. We'll use Kerberos to authenticate users with UW NetID.
+
+    yum install pam_krb5
+    authconfig --enablekrb5 --krb5kdc="k5-primary.u.washington.edu,k5-backup.u.washington.edu" --krb5adminserver="k5-primary.u.washington.edu" --krb5realm="u.washington.edu" --update
+
 ## Computing nodes
 
 ### UEFI Boot

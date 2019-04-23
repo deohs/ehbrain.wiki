@@ -22,7 +22,7 @@ The problem is most likely, one of the following:
 
 If the problem isn't the hostname, you'll need to contact EHIT for assistance.
 
-## Where should I compile or install software?
+### Where should I compile or install software?
 
 Software (including R packages) should be compiled and installed via the head node.
 

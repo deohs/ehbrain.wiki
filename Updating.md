@@ -43,3 +43,7 @@ A compute node can be updated using the same method as the head node. However, t
 Once the node has finished reinstalling, you'll need to update the SSH host key cache:
 
     rocks sync config
+
+## Post Update Issues
+
+net.ipv4.ip_forward = 1

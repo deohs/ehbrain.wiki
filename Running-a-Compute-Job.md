@@ -33,6 +33,18 @@ Each cluster node is configured with approximately 180GB of high speed scratch s
 
 Scratch is conveniently located at /scratch.
 
+### MPI
+
+MPI or Message Passing Interface is used by some parallelized software packages. It is most commonly utilized when running a job that will span multiple compute nodes. If you are using the non-default MPI package, you may need to make some adjustments to command-line arguments, and environment variables. From our testing, the following were needed:
+
+* Disable the loading of default environment modules. Edit your ~/.bashrc file, and add:
+
+        export ROCKS_USER_MODULE_DEF=True
+
+* Add the '--prefix /path/to/mpi' to your mpirun command. For example:
+
+        mpirun --prefix /share/apps/OpenMPI/openmpi-4.0.1 -hostfile host_file ./mpi-hello-world/code/mpi_hello_world
+
 ### Batch
 
 **NOTE:** For long running (several days or weeks) batch jobs, your job should be designed to save checkpoints that it can resume from. That way, in the event the job is terminated due resource usage, node crash, etc. you don't lose all of your work.

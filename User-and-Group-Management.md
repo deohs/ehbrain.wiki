@@ -28,6 +28,10 @@ Rocks uses the standard Linux groupadd command to create groups.
 
     groupadd awesome
 
+If the group is being used to control access to a Grid Engine queue, create an associated ACL.
+
+    qconf -au @awesome awesome
+
 ### Delete a Group
 
 Rocks uses the standard Linux groupdel command to delete groups.

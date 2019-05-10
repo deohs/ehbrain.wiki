@@ -60,3 +60,7 @@ Example of a hostgroup configuration:
     qmod -e all.q
 
 ## Monitoring
+
+### Check Usage By Queue and Host
+
+    qstat -f

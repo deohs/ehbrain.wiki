@@ -61,6 +61,10 @@ Example of a hostgroup configuration:
 
 ## Monitoring
 
+### Check Usage by Queue
+
+    qstat -g c
+
 ### Check Usage By Queue and Host
 
     qstat -f

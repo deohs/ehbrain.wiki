@@ -1,3 +1,23 @@
+## Enable Disk Quotas
+
+**NOTE:** The following operations are performed on the head node or frontend. In this example, we'll enable quotas on /state.
+
+1. Edit /etc/fstab, and add usrquota and grpquota to the mount.
+
+        UUID=5a3ec9d6-32b9-4ffd-9108-8bbf4e20cb46 /state                  ext4    defaults,usrquota,grpquota        1 2
+
+2. Remount the filesystem
+
+        mount -o remount /state
+
+3. Generate the quota files
+
+        quotacheck -cug /state
+
+4. Update the quota files
+
+        quotacheck -avug
+
 ## Creating a new NFS Share
 
 **NOTE:** The following operations are performed on the head node or frontend.

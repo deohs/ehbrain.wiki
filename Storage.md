@@ -16,7 +16,7 @@
 
 4. Update the quota files
 
-        quotacheck -avug
+        quotacheck -mavug
 
 ## Creating a new NFS Share
 

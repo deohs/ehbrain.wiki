@@ -53,6 +53,10 @@ A queue defines the resource limits that a job may request, and on which nodes t
 
         qconf -Aq mesa.q
 
+### Modify Queue
+
+    qconf -mq mesa.q
+
 ### Disable Queue
 
     qmod -d all.q

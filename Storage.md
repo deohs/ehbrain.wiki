@@ -4,7 +4,7 @@
 
 1. Edit /etc/fstab, and add usrquota and grpquota to the mount.
 
-        UUID=5a3ec9d6-32b9-4ffd-9108-8bbf4e20cb46 /state                  ext4    defaults,usrquota,grpquota        1 2
+        UUID=5a3ec9d6-32b9-4ffd-9108-8bbf4e20cb46 /state                  ext4    defaults,usrjquota=aquota.user,grpjquota=aquota.group,jqfmt=vfsv0        1 2
 
 2. Remount the filesystem
 
@@ -17,6 +17,10 @@
 4. Update the quota files
 
         quotacheck -mavug
+
+5. Activate quotas
+
+        quotaon -a
 
 ## Creating a new NFS Share
 

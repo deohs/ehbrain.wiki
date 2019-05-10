@@ -47,7 +47,7 @@ A queue defines the resource limits that a job may request, and on which nodes t
 
         qconf -sq all.q > mesa.q
 
-2. Edit mesa.q using an editor of your choice. In most cases, you'll only need to modify qname, hostlist, users_list, and slots.
+2. Edit mesa.q using an editor of your choice. In most cases, you'll only need to modify qname, hostlist, [users_list](https://github.com/deohs/ehbrain/wiki/User-and-Group-Management#create-a-group), and slots.
 
 3. Load the new configuration
 

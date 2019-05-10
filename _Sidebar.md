@@ -10,8 +10,8 @@
   * [Storage](https://github.com/deohs/ehbrain/wiki/Storage)
   * [Installing Software](https://github.com/deohs/ehbrain/wiki/Installing-Software)
   * Resources
-    * Queues
-    * Monitoring
+    * [Queues](https://github.com/deohs/ehbrain/wiki/Resources#queues)
+    * [Monitoring](https://github.com/deohs/ehbrain/wiki/Resources#monitoring)
   * Accounts
     * [Users](https://github.com/deohs/ehbrain/wiki/User-and-Group-Management#users)
     * [Groups](https://github.com/deohs/ehbrain/wiki/User-and-Group-Management#groups)

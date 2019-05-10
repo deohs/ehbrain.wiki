@@ -26,6 +26,10 @@ If the problem isn't the hostname, you'll need to contact EHIT for assistance.
 
 Software (including R packages) should be compiled and installed via the head node.
 
+### I keep getting "request could not be scheduled, try again later."
+
+Most likely you have forgot to change your Unix primary group, to the group your queue requires. Make sure, you run "newgrp WORKGROUP", before you run qlogin or qsub.
+
 ## Getting Help
 
 Brain users can contact EHIT for assistance in getting connected, installing software, etc. The primary means of contact is via email to ehit[at]uw.edu (replace the [at] with @). Additional contact methods can be found on [Portal](https://portal.deohs.washington.edu/getting-computer-help).

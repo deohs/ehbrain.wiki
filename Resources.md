@@ -39,6 +39,18 @@ Example of a hostgroup configuration:
 
     qconf -sq all.q
 
+### Creating a Queue
+
+1. Export the all.q queue, to use as a base for the new queue
+
+        qconf -sq all.q > mesa.q
+
+2. Edit mesa.q using an editor of your choice. In most cases, you'll only need to modify qname, hostlist, and slots.
+
+3. Load the new configuration
+
+        qconf -Aq mesa.q
+
 ### Disable Queue
 
     qmod -d all.q

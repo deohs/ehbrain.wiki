@@ -38,6 +38,10 @@ Rocks uses the standard Linux groupdel command to delete groups.
 
     groupdel uncool
 
+If the group was being used to control access to a Grid Engine queue, delete the associated ACL.
+
+    qconf -dul uncool
+
 ### Adding a User to a Group
 
 There are a couple ways to add a user to a group on Rocks. If you wish to add them to a single group, you can use gpasswd:

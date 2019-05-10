@@ -31,6 +31,8 @@ Example of a hostgroup configuration:
 
 ## Queues
 
+A queue defines the resource limits that a job may request, and on which nodes the job will be executed. In our case, we'll create a queue for each cluster sponsor, that will then be associated with the hostgroup containing their nodes.
+
 ### List Queues
 
     qconf -sql

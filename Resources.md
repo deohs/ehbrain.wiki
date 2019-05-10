@@ -23,6 +23,10 @@ Example of a hostgroup configuration:
 
     qconf -mhgrp @mesa
 
+### Delete Hostgroup
+
+    qconf -dhgrp @test
+
 ## Queues
 
 ### Disable Queue

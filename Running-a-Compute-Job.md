@@ -62,13 +62,21 @@ A batch job, starts with a job file that defines where (what directory) the job 
     sleep 60
     date
 
-Once the job script has been created, you can submit it to the scheduler:
+Once the job script has been created, you're ready to submit it to the scheduler. The first step, is to switch your Unix primary group, to the workgroup this belongs to (you must already be a member of the group). For example, if you are part of mesa, and working on a project for mesa, you would switch to that primary group.
+
+    newgrp mesa
+
+Now submit the job to the scheduler:
 
     qsub test.sh
 
 Your job will be executed as soon as there is available cluster capacity. For most jobs, this is likely to be immediate. However, if you submit several jobs within a short period of time, your total resource demand may exceed your queue limit. In which case, some jobs will be delayed while they wait for resources.
 
 ### Interactive (SSH)
+
+Just like a batch compute job, you'll need to first switch your Unix primary group, to the group your job is for. For example, if you are working for mesa, you would choose the mesa group.
+
+    newgrp mesa
 
 Requesting an interactive session on a compute node:
 

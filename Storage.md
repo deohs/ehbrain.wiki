@@ -20,7 +20,20 @@
 
 ## Creating a Group Folder
 
-    mkdir /export/groups/X
-    chown root:GROUPX /export/groups/X
-    chmod 2770 /export/groups/X
-    setfacl -d -m u::rwX,g::rwX,o::0 /export/groups/X
+Each work group should be assigned a shared folder for storing common data and applications. For this example, we'll create a folder for the group "mesa".
+
+1. Create the folder
+
+        mkdir /export/groups/mesa
+
+2. Set ownership to root, and the group
+
+        chown root:mesa /export/groups/mesa
+
+3. Set permissions to restrict access to the group. With the default behavior of new files, to have group ownership.
+
+        chmod 2770 /export/groups/mesa
+
+4. Finally, apply a POSIX ACL to set default permissions on files and directories.
+
+        setfacl -d -m u::rwX,g::rwX,o::0 /export/groups/mesa

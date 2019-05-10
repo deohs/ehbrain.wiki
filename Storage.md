@@ -12,7 +12,7 @@
 
 3. Generate the quota files
 
-        quotacheck -cug /state
+        quotacheck -mcug /state
 
 4. Update the quota files
 

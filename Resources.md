@@ -1,5 +1,7 @@
 ## Hostgroups
 
+As the name implies, a hostgroup is a collection of cluster nodes in Grid Engine. Hostgroups can be used to group together hosts for any reason, such as hardware capabilities, or system sponsor. In our case, we're using them to divide systems up based on their sponsor (owner).
+
 ### List Hostgroups
 
     qconf -shgrpl

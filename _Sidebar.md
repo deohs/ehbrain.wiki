@@ -7,6 +7,7 @@
     * [Node Config](https://github.com/deohs/ehbrain/wiki/Customizing-Node-Configuration)
     * [X2Go](https://github.com/deohs/ehbrain/wiki/X2Go-Install)
   * [Updating](https://github.com/deohs/ehbrain/wiki/Updating)
+  * [Storage](https://github.com/deohs/ehbrain/wiki/Storage)
   * [Installing Software](https://github.com/deohs/ehbrain/wiki/Installing-Software)
   * Resources
     * Queues

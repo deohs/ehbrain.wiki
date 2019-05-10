@@ -35,6 +35,10 @@ Example of a hostgroup configuration:
 
     qconf -sql
 
+### Show Queue Configuration
+
+    qconf -sq all.q
+
 ### Disable Queue
 
     qmod -d all.q

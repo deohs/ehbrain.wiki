@@ -57,3 +57,11 @@ Below are some tutorials / guides for common desktop SFTP clients:
 * [WinSCP Quick Start Guide](https://winscp.net/eng/docs/getting_started)
 
 ## Aspera
+
+### Desktop Client (GUI)
+
+The Aspera Desktop Client is installed on the cluster's head node or frontend. Since, the client is primarily used graphically, you will need to establish an X2Go session with the head node, before you can use it. Once connected, open a Terminal window, and run the following:
+
+    asperascp
+
+Since Aspera offers many options for transfers, please see the user's manual for further instructions, http://download.asperasoft.com/download/docs/entsrv/3.9.1/client_admin_linux/webhelp/index.html#dita/aspera_user_interface.html 

@@ -33,6 +33,10 @@ Some software may need to add variables to the environment, rather than simply m
     prepend-path            MANPATH         /share/apps/Java/zulu8.36.0.1-ca-jdk8.0.202-linux_x64/share/man/
     setenv                  JAVA_HOME       /share/apps/Java/zulu8.36.0.1-ca-jdk8.0.202-linux_x64/
 
+### Installing Software for a Group
+
+The install process is the same as for an admin. The difference is where software should be installed. Each group has a shared directory located at /share/groups/GROUP/apps for storing software. Within that directory is a modulefiles sub-directory, for storing your application's Environment Modules.
+
 ## Conda Environments
 
 Conda Environments are created using the conda utility included with Anaconda and Miniconda Python distributions. However, the environments aren't limited to Python, they can contain other languages (such as R), and other software. One major difference between Conda and Environment Modules, is the software installation process. The conda utility is also a package manger, enabling you to install software from various Conda compatible software repositories. As a package manager, conda will resolve any software dependencies for you. Thus reducing the steps involved in installing complex software packages, such as QIIME.

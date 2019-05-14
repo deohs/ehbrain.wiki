@@ -64,4 +64,4 @@ The Aspera Desktop Client is installed on the cluster's head node or frontend. S
 
     asperascp
 
-Since Aspera offers many options for transfers, please see the user's manual for further instructions, http://download.asperasoft.com/download/docs/entsrv/3.9.1/client_admin_linux/webhelp/index.html#dita/aspera_user_interface.html 
+Since Aspera offers many options for transfers, please review the [user's manual](http://download.asperasoft.com/download/docs/entsrv/3.9.1/client_admin_linux/webhelp/index.html#dita/aspera_user_interface.html) for further details.

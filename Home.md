@@ -30,6 +30,10 @@ Software (including R packages) should be compiled and installed via the head no
 
 Most likely you have forgot to change your Unix primary group, to the group your queue requires. Make sure, you run "newgrp WORKGROUP", before you run qlogin or qsub.
 
+### Where should I store my group's files?
+
+Each group that sponsors brain, has a group folder located in /share/groups. Within each group folder, we automatically create an "apps" directory, for your storing software you install, along with a modulefiles sub-directory for Environment Modules.
+
 ## Getting Help
 
 Brain users can contact EHIT for assistance in getting connected, installing software, etc. The primary means of contact is via email to ehit[at]uw.edu (replace the [at] with @). Additional contact methods can be found on [Portal](https://portal.deohs.washington.edu/getting-computer-help).

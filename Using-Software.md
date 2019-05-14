@@ -24,6 +24,14 @@ Viewing an Environment Module's help information (not all environments contain h
 
 ### Group or User Specific (Installed by a User or Group)
 
+If your group created their Enivronment Modules files in the standard location, /share/groups/GROUP/apps/modulefiles, loading them is easy. Simply run the following command:
+
+    module load groups/GROUP
+
+Once loaded, you can list your group's modules with:
+
+    module avail
+
 ## Conda Environments
 
 ### System-wide (Installed by an Admin)

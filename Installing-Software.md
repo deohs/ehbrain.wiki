@@ -78,10 +78,10 @@ Environment Modules shouldn't be used to load a conda environment. The conda uti
         puts stderr ""
         puts stderr "\tActivate the FishTaco conda environment with:"
         puts stderr ""
-        puts stderr "\t\tconda activate /share/apps/FishTaco/fishtaco-1.1.1"
+        puts stderr "\t\tsource activate /share/apps/FishTaco/fishtaco-1.1.1"
         puts stderr ""
         puts stderr "\tDeactivate FishTaco before using other Python environments:"
-        puts stderr "\t\tdeactivate"
+        puts stderr "\t\tsource deactivate"
         puts stderr "\t\tmodule unload FishTaco/fishtaco-1.1.1"
     }
 

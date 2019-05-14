@@ -58,15 +58,13 @@ Below are some tutorials / guides for common desktop SFTP clients:
 
 ## Aspera
 
-### Desktop Client (GUI)
-
-The Aspera Desktop Client is installed on the cluster's head node or frontend. Since, the client is primarily used graphically, you will need to establish an X2Go session with the head node, before you can use it. Once connected, open a Terminal window, and run the following:
+The Aspera Desktop Client is installed on the cluster's head node or frontend. The client supports both graphical and command-line modes of operation. However, the graphical mode is the primary mode of operation. For the graphical mode, you'll need to establish an X2Go session with the cluster head node. Once connected, open a Terminal window, and run the following:
 
     asperascp
 
 Since Aspera offers many options for transfers, please review the [user's manual](http://download.asperasoft.com/download/docs/entsrv/3.9.1/client_admin_linux/webhelp/index.html#dita/aspera_user_interface.html) for further details.
 
-The Desktop Client does offer a command-line interface, which may meet your data transfer needs. Please see the CLI section of the manual for a description of features, and how to initiate a transfer.
+While the Desktop Client's command-line mode may lack some features, it may meet your data transfer needs. Please see the CLI section of the manual for a description of features, and how to initiate a transfer.
 
 * [ASCP](http://download.asperasoft.com/download/docs/entsrv/3.9.1/client_admin_linux/webhelp/index.html#dita/ascp_2.html)
 * [ASCP4](http://download.asperasoft.com/download/docs/entsrv/3.9.1/client_admin_linux/webhelp/index.html#dita-a4/a4_container.html)

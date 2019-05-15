@@ -34,6 +34,10 @@ Most likely you have forgot to change your Unix primary group, to the group your
 
 Each group that sponsors brain, has a group folder located in /share/groups. Within each group folder, we automatically create an "apps" directory, for your storing software you install, along with a modulefiles sub-directory for Environment Modules.
 
+### When building R packages, R can't find g++...
+
+Most likely you are trying to build R packages on one of the compute nodes, rather than the frontend. All software compilation should be done on the front end, as the compute nodes lack compilers and development libraries.
+
 ## Getting Help
 
 Brain users can contact EHIT for assistance in getting connected, installing software, etc. The primary means of contact is via email to ehit[at]uw.edu (replace the [at] with @). Additional contact methods can be found on [Portal](https://portal.deohs.washington.edu/getting-computer-help).

@@ -41,7 +41,7 @@ Brain utilizes Environment Modules to swap in and out various software versions 
 
         rstudio
 
-**NOTE:** You can't install R packages, from the compute nodes. This gives you a couple options for installing packages. You could launch R and R Studio from the cluster head node (frontend), and install your packages. The second way, is to use R's builtin interactive environment to install your packages on the head node.
+**NOTE:** You can't install R packages from the compute nodes. This gives you a couple options for installing packages. You could launch R and R Studio from the cluster head node (frontend), and install your packages. The second way, is to use R's builtin interactive environment to install your packages on the head node.
 
 ### Installing R Packages
 

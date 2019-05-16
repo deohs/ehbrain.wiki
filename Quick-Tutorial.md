@@ -29,3 +29,15 @@ When working on Brain, it's important to consider the size of your dataset, and 
 4. If everything went well, you should receive the message "Entering SGE interactive session..."
 
 ## Launching R and R Studio
+
+Brain utilizes Environment Modules to swap in and out various software versions from your system path. This makes it easy for you to find what software is available, along with the specific versions of offered. One of the side benefits of modules, is their ability to automatically load any modules the software depends on.
+
+1. At your interactive session's shell prompt, enter the following to load R 3.6.0 and R Studio 1.2.1335 into your path.
+
+        module load R/R-3.6.0
+        module load R/rstudio-1.2.1335
+
+2. Finally, launch R Studio from the prompt:
+
+        rstudio
+

@@ -21,5 +21,9 @@ When working on Brain, it's important to consider the size of your dataset, and 
 
 1. From within the IceWM desktop environment, click on the application menu (lower left corner, has a CentOS logo)
 2. Navigate the menu to Programs > System Tools > Terminal
+3. You should see the familiar Linux terminal or shell environment. For this demonstration, I'll be using the group "demo", along with resource queue "demo.q". Replace those values with the group and queue you have access to. At the shell prompt, request an interactive session:
+        newgrp demo
+        qlogin -q demo.q -pe smp 2
+4. If everything went well, you should receive the message "Entering SGE interactive session..."
 
 ## Launching R and R Studio

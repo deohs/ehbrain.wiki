@@ -62,3 +62,15 @@ By utilizing R's builtin interactive environment, you can install packages while
        install.packages('tidyverse')
 
 6. After a short delay, you will be prompted to select a CRAN mirror. Choose "0-Cloud", which should be at the top. Then, click "OK".
+
+## Ending your session
+
+Once you have finished working on Brain, it's important to properly end your interactive session. Failing to end it, will tie up resources that could be used by other users of your group's resource queue.
+
+1. Make sure you have saved any code, and output data from R Studio to your home or group directory.
+2. Exit R Studio (File > Quit Session)
+3. At your Linux prompt, exit the interactive session:
+
+        exit
+
+4. Click on the application menu (lower left, has a CentOS logo), and choose "Logout".

@@ -17,6 +17,7 @@
     * [Users](https://github.com/deohs/ehbrain/wiki/User-and-Group-Management#users)
     * [Groups](https://github.com/deohs/ehbrain/wiki/User-and-Group-Management#groups)
 * User Guide
+  * [Quick Tutorial](https://github.com/deohs/ehbrain/wiki/Quick-Tutorial)
   * [Connecting](https://github.com/deohs/ehbrain/wiki/Connecting-to-Brain)
   * [Transferring Data](https://github.com/deohs/ehbrain/wiki/Transferring-Data-to-Brain)
   * Software

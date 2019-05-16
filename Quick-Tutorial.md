@@ -15,7 +15,7 @@ Once connected, you should be presented with an IceWM desktop environment. IceWM
 
 ## Starting an Interactive Session
 
-When working on Brain, it's important to consider the size of your dataset, and the number of computing cores needed. Unlike other systems, with Brain, you have to ask the scheduler (Grid Engine) for an allocation of resources. The scheduler uses that allocation request to find a computing node with the available capacity to meet your need. For this demonstration, we'll assume the dataset is about 4GB in size, and is limited to a single core of computing power.
+When working on Brain, it's important to consider the size of your dataset, and the number of computing cores needed. Unlike other systems, with Brain, you have to ask the scheduler (Grid Engine) for an allocation of resources. The scheduler uses that allocation request to find a computing node with the available capacity to meet your need. For this demonstration, we'll assume the dataset is about 4GB in size, and is limited to a single core of computing power. When determining the amount of resources required, you'll need to factor in both the dataset size, and what operations you will be performing on it. For example, if you make multiple subsets of the main dataset, your memory requirements may be several times the initial size. For this demonstration, we'll be requesting 16GB of RAM.
 
 **NOTE:** A single core of computing power is equivalent to 2 hyperthreads, or 2 vCPUs. On Brain, this will be referred to as 2 slots of computing capacity (a slot is 1 hyperthread, and approximately 8GB RAM).
 

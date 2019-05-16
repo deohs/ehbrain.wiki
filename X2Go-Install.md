@@ -28,3 +28,26 @@ While computing clusters are typically used for batch processing and command-lin
 
         qlogin_command               /opt/gridengine/bin/rocks-qlogin.sh
         qlogin_daemon                /usr/sbin/sshd -i
+
+6. Modify the cluster's extend-compute.xml, to create a helper script that will import various SGE supplied environment variables into the user's environment. Once the modifications are performed, rebuild the Rocks distribution.
+
+        <file name="/etc/profile.d/sge-interactive-env.sh" owner="root.root" perms="0644">
+        # https://arc.liv.ac.uk/pipermail/gridengine-users/2010-February/029106.html
+
+        # Find the job ID by looking at the sge_shepherd process
+        MYPARENT=`ps -p $$ -o ppid --no-header`
+        MYPARENT=`ps -p $MYPARENT -o ppid --no-header`
+        MYPARENT=`ps -p $MYPARENT -o ppid --no-header`
+        MYSTARTUP=`ps -p $MYPARENT -o command --no-header`
+        if [ "${MYSTARTUP:0:13}" = "sge_shepherd-" ]; then
+            echo -n "Entering SGE interactive session: "
+            MYJOBID=${MYSTARTUP:13}
+            MYJOBID=${MYJOBID% -bg}
+            echo "Job ${MYJOBID}"
+
+            # Source parts of the sge_shepherd's environment file and export them in to our environment
+            SGE_SPOOL=/opt/gridengine/default/spool
+            ENVFILE=${SGE_SPOOL}/$(hostname -s)/active_jobs/${MYJOBID}.1/environment
+            source &lt;(sed -n -e 's/^SGE_\|^TMPDIR/export &amp;/p' $ENVFILE)
+        fi
+        </file>

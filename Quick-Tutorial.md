@@ -49,3 +49,16 @@ By utilizing R's builtin interactive environment, you can install packages while
 
 1. Locate your Terminal window
 2. Click on the "File" menu, and select "New Window"
+3. At the familiar Linux shell prompt, load the R environment module:
+
+        module load R/R-3.6.0
+
+4. Next, launch R's interactive environment:
+
+       R
+
+5. For this demo, I'll be installing the 'tidyverse' package:
+
+       install.packages('tidyverse')
+
+6. After a short delay, you will be prompted to select a CRAN mirror. Choose "0-Cloud", which should be at the top. Then, click "OK".

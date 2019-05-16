@@ -1,0 +1,1 @@
+This quick tutorial aims provide an overview of the complete process from connecting to Brain, to having an application running on it. For this tutorial, we'll be using R and R Studio, as they are commonly used applications among Brain's userbase.

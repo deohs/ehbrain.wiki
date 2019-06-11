@@ -4,7 +4,7 @@ Brain's storage system isn't intended for long-term storage of data. As a result
 
 SFTP will likely be your most common method of data transfer. Using SFTP, you can easily transfer data to/from other DEOHS systems to the cluster. In general, there are two main ways you can perform the transfer. The first being to initiate the transfer using a SFTP client installed on the cluster, with the second being an SFTP client on your DEOHS desktop (or laptop).
 
-### Cluster Initiated
+### Cluster Initiated (Command Line)
 
 When establishing an SFTP session from the cluster, it's best to do so from the head node. This offer the best performance when accessing files on the cluster's storage system. For SFTP connections, you can use the builtin "sftp" command line client. Here's how:
 
@@ -39,6 +39,20 @@ Upload a directory (recursive upload):
 Exit the SFTP session:
 
     quit
+
+### Cluster Initiated (GUI)
+
+Brain's desktop environment includes a builtin file manager, that can speak multiple protocols including SFTP. With it, you can transfer files to remote systems in a graphical manner.
+
+1. Click on the "Start" or Application menu (in the lower left corner of the screen)
+2. Navigate to Programs > Accessories > Files
+3. Within "Files", click on "Other Locations"
+4. Look for "Connect To Server", and enter "sftp://server.you.want.to.access/"
+5. Click on the "Connect" button. You will be prompted for credentials, and to accept the server's SSH fingerprint.
+6. Once connected, press Ctrl + L, in order to edit the "Path" field.
+7. With the "Path" field editable, enter the full path to the files you wish to access.
+
+The "Files" app will keep the SFTP connection open, as long as the window itself is running. Transferring files is as simple as drag and drop, or copy and paste between folders within "Files".
 
 ### Desktop (or Laptop) Initiated
 

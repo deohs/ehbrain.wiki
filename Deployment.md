@@ -37,6 +37,20 @@ For the private interface, bonding must be configured after installation.
     rocks set host interface options deohs-brain bond1 options="miimon=100 mode=802.3ad lacp_rate=fast xmit_hash_policy=layer3+4"
     rocks sync host network deohs-brain
 
+## Enable MSS Clamping
+
+Enable MSS clamping to ensure packets sent to remote external servers have a "normal" MTU. This would normally be handled by Path MTU Discovery, however, some firewall configurations can break MTU detection.
+
+    *mangle
+    :PREROUTING ACCEPT [0:0]
+    :INPUT ACCEPT [0:0]
+    :FORWARD ACCEPT [0:0]
+    :OUTPUT ACCEPT [0:0]
+    :POSTROUTING ACCEPT [0:0]
+    -A POSTROUTING -o bond0 -p tcp -m tcp --tcp-flags SYN,RST SYN -j TCPMSS --set-mss 1460
+    COMMIT
+
+
 ## Updates
 
 Before deploying the first compute nodes, it's important to build all update rolls, and apply them to the head node. This will avoid the need to redeploy any compute nodes, after the rolls are built. The update process is covered in detail on the [Updating](https://github.com/deohs/ehbrain/wiki/Updating) page.

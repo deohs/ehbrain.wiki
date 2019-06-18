@@ -41,6 +41,8 @@ For the private interface, bonding must be configured after installation.
 
 Enable MSS clamping to ensure packets sent to remote external servers have a "normal" MTU. This would normally be handled by Path MTU Discovery, however, some firewall configurations can break MTU detection.
 
+Edit /etc/sysconfig/iptables, and add the following to the end:
+
     *mangle
     :PREROUTING ACCEPT [0:0]
     :INPUT ACCEPT [0:0]

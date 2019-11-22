@@ -56,4 +56,4 @@ During an update, you may find that the sysctl.conf on the head node is reset to
 
 After updating the head node, hostbased authentication stopped working. The problem was traced to ssh-keysign no longer being setuid.
 
-    chmod u+s /usr/lib/openssh/ssh-keysign
+    chmod u+s /usr/libexec/openssh/ssh-keysign

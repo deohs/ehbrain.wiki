@@ -9,6 +9,8 @@
   * [Updating](https://github.com/deohs/ehbrain/wiki/Updating)
   * [Storage](https://github.com/deohs/ehbrain/wiki/Storage)
   * [Installing Software](https://github.com/deohs/ehbrain/wiki/Installing-Software)
+    * [Environment Modules](https://github.com/deohs/ehbrain/wiki/Installing-Software#environment-modules)
+    * [Conda Environments](https://github.com/deohs/ehbrain/wiki/Installing-Software#conda-environments)
   * Resources
     * [Hostgroups](https://github.com/deohs/ehbrain/wiki/Resources#hostgroups)
     * [Queues](https://github.com/deohs/ehbrain/wiki/Resources#queues)

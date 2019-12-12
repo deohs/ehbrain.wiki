@@ -97,3 +97,7 @@ List jobs you have running:
 Terminating a running job:
 
     qdel JOBID
+
+Get detailed on a job, such as why it may have failed:
+
+    qstat -j JOBID

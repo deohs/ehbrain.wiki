@@ -61,7 +61,8 @@ However, for macOS users, this may offer a better user experience compared to X2
 
     `exec /usr/bin/icewm-session`
 
-4. Create an SSH tunnel from your computer to the head node.
+4. From a macOS Terminal. Create an SSH tunnel from your computer to the head node.
 
     `ssh -L 3390:localhost:3389 YOURNETID@brain.deohs.washington.edu`
+
 5. Launch Microsoft Remote Desktop Connection, and create a connection to "localhost:3390". Be careful in selecting the display resolution, and color depth, as that will impact performance.

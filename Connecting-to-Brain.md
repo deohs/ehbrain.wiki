@@ -40,3 +40,28 @@ If you are connecting from a system other than a DEOHS desktop, you will need to
 * Compression: 256-rdp-compressed
 
 **NOTE:** You may want to play with the compression setting to find what works best for you. Keep in mind, some of the options can use a lot of network bandwidth, which may perform poorly when connecting via wifi or from off campus. We recommend the 256-rdp-compressed, as it offers a good balance of low bandwidth, along with great image quality.
+
+## XRDP
+
+XRDP uses Microsoft Remote Desktop to connect to a Linux system. The experience does have some limitations compared to X2Go, such as:
+
+* Can't change display resolution on an existing session
+* Can't copy-paste between your computer and the server
+* No audio support
+
+However, for macOS users, this may offer a better user experience compared to X2Go.
+
+**NOTE:** These instructions currently assume you are connecting from a DEOHS wired subnet. A revision to this process enabling access from other networks can be expected.
+
+1. Connect to the head node using SSH, as outlined previously on this page
+2. Configure Xorg (graphical display system) to default to using the IceWM environment
+3. Create a file called ".Xclients" containing the following content (easiest editor option is "nano .Xclients"):
+
+    `#!/usr/bin/bash`
+
+    `exec /usr/bin/icewm-session`
+
+4. Create an SSH tunnel from your computer to the head node.
+
+    `ssh -L 3390:localhost:3389 YOURNETID@brain.deohs.washington.edu`
+5. Launch Microsoft Remote Desktop Connection, and create a connection to "localhost:3390". Be careful in selecting the display resolution, and color depth, as that will impact performance.

@@ -58,6 +58,7 @@ However, for macOS users, this may offer a better user experience compared to X2
    - Create a file called "~/.Xclients" containing the following content (easiest editor option is "nano ~/.Xclients"):
 
         `#!/usr/bin/bash`
+
         `exec /usr/bin/icewm-session`
 
    - Make this file executable with this shell command: `chmod +x ~/.Xclients`

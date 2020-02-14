@@ -55,11 +55,10 @@ However, for macOS users, this may offer a better user experience compared to X2
 
 1. Connect to the head node using SSH, as outlined previously on this page
 2. Configure Xorg (graphical display system) to default to using the IceWM environment
-3. Create a file called ".Xclients" containing the following content (easiest editor option is "nano .Xclients"):
-
-    `#!/usr/bin/bash`
-
-    `exec /usr/bin/icewm-session`
+   - Create a file called "~/.Xclients" containing the following content (easiest editor option is "nano ~/.Xclients"):
+        #!/usr/bin/bash`
+        exec /usr/bin/icewm-session`
+   - Make this file executable with this shell command: `chmod +x ~/.Xclients`
 4. From a macOS Terminal. Create an SSH tunnel from your computer to the head node via the SSH tunnel server listed on Portal.
 
     `ssh -L 2022:brain.deohs.washington.edu:22 YOURNETID@TUNNELSERVER`

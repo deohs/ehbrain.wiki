@@ -75,3 +75,5 @@ However, for macOS users, this may offer a better user experience compared to X2
     `ssh -L 127.0.0.1:3390:localhost:3389 YOURNETID@brain.deohs.washington.edu`
 
 7. Launch Microsoft Remote Desktop Connection, and create a connection to "localhost:3390". Be careful in selecting the display resolution, and color depth, as that will impact performance.
+
+NOTE: The free macOS application [SSH Tunnel Manager](https://www.macupdate.com/app/mac/10128/ssh-tunnel-manager) can be used to manage multiple SSH tunnels, such as the two tunnels in steps 4 and 5.

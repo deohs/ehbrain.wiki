@@ -70,4 +70,8 @@ However, for macOS users, this may offer a better user experience compared to X2
 
     `ssh -p 2022 -L 3390:localhost:3389 YOURNETID@localhost`
 
-6. Launch Microsoft Remote Desktop Connection, and create a connection to "localhost:3390". Be careful in selecting the display resolution, and color depth, as that will impact performance.
+6. Alternatively, if you are on a DEOHS subnet, steps 4 and 5 may both be accomplished with this single command:
+
+    `ssh -L 127.0.0.1:3390:localhost:3389 YOURNETID@brain.deohs.washington.edu`
+
+7. Launch Microsoft Remote Desktop Connection, and create a connection to "localhost:3390". Be careful in selecting the display resolution, and color depth, as that will impact performance.

@@ -75,6 +75,10 @@ A queue defines the resource limits that a job may request, and on which nodes t
 
     qstat -f
 
+### Show All Jobs
+
+    qstat -u '*'
+
 ### View Historical CPU, RAM, and Network Usage
 
 The cluster has a Ganglia instance which tracks historical resource utilization on a per-node basis. Ganglia can be accessed via a browser session on the frontend node, at http://127.0.0.1/ganglia/.

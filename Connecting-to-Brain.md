@@ -28,11 +28,12 @@ Below are some guides on using common SSH clients:
 * Login: Your NetID
 * Session type: ICEWM
 
-If you are connecting from a system other than a DEOHS desktop, you will need to use an SSH tunnel. Check the box "Use Proxy server for SSH connection". Then, under "Proxy server", use the following:
+If you are connecting from a system other than a DEOHS (dept.) desktop, you will need to use an SSH tunnel. Check the box "Use Proxy server for SSH connection". Then, under "Proxy server", use the following:
 
 * Type: SSH
 * Host: <address of SSH proxy server - ask your IT dept.>
-* Same login as on X2Go Server: Checked
+* Same login as on X2Go Server: Checked (because your NetID is used for both)
+* Same password as on X2Go Server: Checked (only if the dept. password is the same as org. password)
 
 ### Connection
 

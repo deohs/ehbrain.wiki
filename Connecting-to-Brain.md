@@ -31,7 +31,7 @@ Below are some guides on using common SSH clients:
 If you are connecting from a system other than a DEOHS desktop, you will need to use an SSH tunnel. Check the box "Use Proxy server for SSH connection". Then, under "Proxy server", use the following:
 
 * Type: SSH
-* Host: Tunnel Server is on Portal
+* Host: <address of SSH proxy server - ask your IT dept.>
 * Same login as on X2Go Server: Checked
 
 ### Connection

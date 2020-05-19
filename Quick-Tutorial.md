@@ -51,7 +51,7 @@ Brain utilizes Environment Modules to swap in and out various software versions 
 
 By utilizing R's builtin interactive environment, you can install packages while R Studio is running on a compute node. While this process may seem a bit uncomfortable at first, it's somewhat typical of high performance computing environments. In HPC environments, compute nodes rarely have compilers or software installation tools installed, thus forcing users to install via a head node or compiler node.
 
-1. Locate your Terminal window
+1. Locate your Terminal window (the Terminal app not the Terminal tab in RStudio)
 2. Click on the "File" menu, and select "New Window"
 3. At the familiar Linux shell prompt, load the R environment module:
 

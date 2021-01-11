@@ -34,6 +34,10 @@ Most likely you have forgot to change your Unix primary group, to the group your
 
 Each group that sponsors brain, has a group folder located in /share/groups. Within each group folder, we automatically create an "apps" directory, for your storing software you install, along with a modulefiles sub-directory for Environment Modules.
 
+### Is data on brain backed up?
+
+No. Brain's storage system isn't backed up. Each user or group is responsible for backing up the files they wish to protect.
+
 ### When building R packages, R can't find g++...
 
 Most likely you are trying to build R packages on one of the compute nodes, rather than the frontend. All software compilation should be done on the front end, as the compute nodes lack compilers and development libraries.

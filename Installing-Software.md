@@ -94,3 +94,7 @@ Environment Modules shouldn't be used to load a conda environment. The conda uti
     }
 
     ModulesHelp
+
+## Singularity Containers
+
+Singularity enables the use of container based software distribution, including the ability to run Docker containers. With container technology, you can package scripts, applications, and their dependencies into a single read only file. For more information, see the Singularity user guide at https://sylabs.io/guides/3.7/user-guide/.

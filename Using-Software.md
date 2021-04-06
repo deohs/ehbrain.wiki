@@ -89,3 +89,7 @@ System software are applications or libraries installed within the global path o
 Unmanaged software are applications or libraries that are installed outside of the global path, and not contained within an Environment Module or Conda Environment. Running these applications can vary, as they may depend on additional environment variables. However, for most applications, it's simply a matter of using their full path. For example:
 
     /home/jtyocum/local_R/R-3.4.0/bin/R
+
+## Singularity Containers
+
+Singularity enables the use of container based software distribution, including the ability to run Docker containers. With container technology, you can package scripts, applications, and their dependencies into a single read only file. For more information, see the Singularity user guide at https://sylabs.io/guides/3.7/user-guide/.

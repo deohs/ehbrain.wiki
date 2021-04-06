@@ -28,3 +28,4 @@
   * [Jobs](https://github.com/deohs/ehbrain/wiki/Running-a-Compute-Job)
     * [Running](https://github.com/deohs/ehbrain/wiki/Running-a-Compute-Job#scheduling-a-job)
     * [Managing](https://github.com/deohs/ehbrain/wiki/Running-a-Compute-Job#managing-jobs)
+  * [RStudio Server](https://github.com/deohs/ehbrain/wiki/RStudio-Server)

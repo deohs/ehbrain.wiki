@@ -3,7 +3,7 @@ RStudio Server is supported on Brain through the use of Singularity containers. 
 ## Starting a Session
 
 1. To get started, you'll need need establish an SSH session with Brain.
-2. Once connected, you'll need to start an interactive computing session.
+2. Once connected, you'll need to start an interactive computing session with [qlogin](https://github.com/deohs/ehbrain/wiki/Running-a-Compute-Job#interactive-ssh).
 3. From your interactive session, you can request a list of available RStudio Server images, with:
 
         /share/apps/Singularity/start_rstudio_server.sh

@@ -12,6 +12,8 @@ Brain doesn't have access to the department's main network storage. You will nee
 
 R Studio Desktop is installed on Brain. You'll need to connect to the cluster using X2Go. Once connected request an interactive computing session, and activate the R and R Studio environments.
 
+Alternatively, you can use R Studio Server via your browser. For details, see https://github.com/deohs/ehbrain/wiki/RStudio-Server
+
 ### I can't connect to database XXX... 
 
 The problem is most likely, one of the following:

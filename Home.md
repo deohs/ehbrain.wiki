@@ -1,4 +1,4 @@
-Brain is a small computing cluster running [Rocks 7](http://www.rocksclusters.org/). The cluster currently consists of 14 compute nodes, and 1 head node with a total capacity of 400 cores, and approximately 5.5TB of RAM. Cluster nodes are interconnected via 2x 10Gb Ethernet.
+Brain is a small computing cluster running [Rocks 7](http://www.rocksclusters.org/). The cluster currently consists of 16 compute nodes, and 1 head node with a total capacity of 464 cores, and approximately 6.2TB of RAM. Cluster nodes are interconnected via 2x 10Gb Ethernet.
 
 This Wiki will serve as the primary source for cluster documentation. It will be divided into two major topic groups, cluster administration, and end-user tasks. In cases where a topic must reference potentially sensitive information, that information should be stored on the [DEOHS Portal](https://portal.deohs.washington.edu/), and a reference link provided.
 

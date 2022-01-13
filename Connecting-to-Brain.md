@@ -32,8 +32,8 @@ If you are connecting from a system other than a DEOHS (dept.) desktop, you will
 
 * Type: SSH
 * Host: <address of SSH proxy server - ask your IT dept.>
-* Same login as on X2Go Server: Checked (because your NetID is used for both)
-* Same password as on X2Go Server: Checked (only if the dept. password is the same as org. password)
+* Same login as on X2Go Server: Checked
+* Same password as on X2Go Server: Checked
 
 ### Connection
 

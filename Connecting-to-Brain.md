@@ -63,18 +63,4 @@ However, for macOS users, this may offer a better user experience compared to X2
         `exec /usr/bin/icewm-session`
 
    - Make this file executable with this shell command: `chmod +x ~/.Xclients`
-4. From a macOS Terminal. Create an SSH tunnel from your computer to the head node via the SSH tunnel server listed on Portal.
-
-    `ssh -L 2022:brain.deohs.washington.edu:22 YOURNETID@TUNNELSERVER`
-
-5. From a second macOS Terminal. Create an SSH tunnel from your computer to the head node.
-
-    `ssh -p 2022 -L 3390:localhost:3389 YOURNETID@localhost`
-
-6. Alternatively, if you are on a DEOHS subnet, steps 4 and 5 may both be accomplished with this single command:
-
-    `ssh -L 127.0.0.1:3390:localhost:3389 YOURNETID@brain.deohs.washington.edu`
-
-7. Launch Microsoft Remote Desktop Connection, and create a connection to "localhost:3390". Be careful in selecting the display resolution, and color depth, as that will impact performance.
-
-NOTE: The free macOS application [SSH Tunnel Manager](https://www.macupdate.com/app/mac/10128/ssh-tunnel-manager) can be used to manage multiple SSH tunnels, such as the two tunnels in steps 4 and 5.
+3. Download the Remote Desktop configuration file for BRAIN from, https://portal.deohs.washington.edu/gatekeeper, and double-click it to connect. For the initial prompt use your UW NetID, and approve the Duo push on your phone.
